@@ -1,26 +1,14 @@
 [
   {
-    "id": 2,
-    "title": "Автобус",
-    "amount": 1000,
-    "category": "transport"
+    "title": "Pc",
+    "amount": 15000,
+    "category": "fun",
+    "id": 3
   },
   {
-    "id": 3,
-    "title": "Кино",
-    "amount": 16000,
-    "category": "fun"
-  },
-  {
-    "id": 5,
-    "title": "Кофе",
-    "amount": 7600,
-    "category": "food"
-  },
-  {
-    "title": "buuz",
-    "amount": 10000,
+    "title": "Books ",
+    "amount": 35000,
     "category": "food",
-    "id": 6
+    "id": 4
   }
 ]
